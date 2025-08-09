@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "my_krml_25732140"
+version = "0.1.0"
+description = "custom package for lab 1"
+authors = ["Monty Python"]
+license = "None"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11.4"
+scikit-learn = "1.5.1"
+pytest = "8.2.2"
+jupyterlab = "4.2.3"
+
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
